@@ -1,33 +1,21 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vitrine do Chefe - Recomendações Mercado Livre</title>
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- FontAwesome para ícones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Favicon (Foto de perfil de vocês) -->
     <link rel="icon" type="image/jpeg" href="asset_file_22a7c8_v3.jpg">
     <style>
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            background-color: #FAF8F5;
-        }
-        .serif-font {
-            font-family: 'Playfair Display', serif;
-        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #FAF8F5; }
+        .serif-font { font-family: 'Playfair Display', serif; }
     </style>
 </head>
 <body class="text-neutral-800 min-h-screen flex flex-col antialiased">
-
-
-    <!-- Cabeçalho / Header -->
     <header class="bg-white border-b border-neutral-100 sticky top-0 z-40 shadow-sm">
         <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
             <div class="flex items-center gap-3">
@@ -35,67 +23,50 @@
                 <div>
                     <h1 class="serif-font text-lg md:text-xl font-bold tracking-tight text-neutral-900 flex items-center gap-1.5">
                         Vitrine do Chefe
-                        <span class="inline-flex items-center text-xs bg-amber-50 text-amber-700 px-2 py-0.5 rounded-full font-sans font-medium border border-amber-200">
+                        <span class="inline-flex items-center text-[10px] bg-amber-50 text-amber-700 px-2 py-0.5 rounded-full font-sans font-medium border border-amber-200">
                             <i class="fa-solid fa-circle-check mr-1 text-amber-600"></i>Recomendado
                         </span>
                     </h1>
-                    <p class="text-xs text-neutral-500 font-medium">Meus links oficiais de afiliado Mercado Livre</p>
+                    <p class="text-xs text-neutral-500 font-medium">Meus links oficiais Mercado Livre</p>
                 </div>
             </div>
-            <div>
-                <button onclick="toggleAdminModal()" class="text-xs bg-neutral-900 text-white hover:bg-neutral-800 px-3.5 py-2 rounded-full font-medium transition-all duration-200 shadow-sm flex items-center gap-1.5">
-                    <i class="fa-solid fa-sliders text-[10px]"></i>
-                    Gerenciar Vitrine
-                </button>
-            </div>
+            <button onclick="toggleAdminModal()" class="text-xs bg-neutral-900 text-white hover:bg-neutral-800 px-3 py-2 rounded-full font-medium transition-all duration-200 shadow-sm flex items-center gap-1.5">
+                <i class="fa-solid fa-sliders text-[10px]"></i>
+                Gerenciar
+            </button>
         </div>
     </header>
 
-
-    <!-- Banner de Boas-vindas -->
     <section class="max-w-5xl mx-auto px-4 pt-6 pb-2 w-full">
-        <div class="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-100 rounded-2xl p-5 md:p-6 shadow-sm relative overflow-hidden flex flex-col md:flex-row md:items-center justify-between gap-4">
-            <div class="relative z-10">
-                <span class="text-xs font-bold tracking-wider text-amber-800 uppercase bg-amber-100/70 px-2.5 py-1 rounded-full">Produtos Testados & Aprovados</span>
+        <div class="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-100 rounded-2xl p-5 md:p-6 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+                <span class="text-[10px] font-bold tracking-wider text-amber-800 uppercase bg-amber-100/70 px-2.5 py-1 rounded-full">Produtos Testados & Aprovados</span>
                 <h2 class="serif-font text-2xl md:text-3xl font-bold text-neutral-900 mt-2">Equipe sua cozinha com o melhor custo-benefício</h2>
-                <p class="text-sm text-neutral-600 mt-1 max-w-xl">Selecionamos utensílios e panelas que realmente usamos e confiamos, direto do Mercado Livre com descontos especiais.</p>
+                <p class="text-sm text-neutral-600 mt-1 max-w-xl">Selecionamos utensílios e panelas que realmente usamos e confiamos, direto do Mercado Livre.</p>
             </div>
-            <div class="flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-amber-200/50 rounded-xl px-4 py-2.5 self-start md:self-center">
+            <div class="flex items-center gap-2 bg-white/80 border border-amber-200/50 rounded-xl px-4 py-2.5 self-start md:self-center">
                 <img src="https://http2.mlstatic.com/frontend-assets/ui-navigation/5.18.9/mercadolivre/favicon.svg" alt="Mercado Livre" class="w-5 h-5">
                 <span class="text-xs font-semibold text-neutral-700">Parceiro Afiliado Mercado Livre</span>
             </div>
         </div>
     </section>
 
-
-    <!-- Controles de Busca, Filtros e Ordenação -->
     <section class="max-w-5xl mx-auto px-4 py-4 w-full sticky top-[69px] bg-[#FAF8F5] z-30">
         <div class="flex flex-col gap-3.5 bg-white p-3.5 rounded-2xl border border-neutral-100 shadow-sm">
-            <!-- Barra de Busca -->
             <div class="relative">
                 <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-neutral-400 text-sm"></i>
-                <input type="text" id="searchInput" oninput="filterProducts()" placeholder="Buscar por panelas, facas, eletros..." class="w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 hover:bg-neutral-100/70 focus:bg-white border border-neutral-200 focus:border-neutral-900 focus:ring-1 focus:ring-neutral-900 rounded-xl outline-none transition-all duration-150">
+                <input type="text" id="searchInput" oninput="filterProducts()" placeholder="Buscar por panelas, facas, eletros..." class="w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 rounded-xl outline-none border border-neutral-200 focus:border-neutral-900 focus:ring-1 focus:ring-neutral-900 transition-all">
             </div>
-
-
-            <!-- Categorias e Ordenação -->
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-1 border-t border-neutral-100">
-                <!-- Chips de Categoria -->
-                <div class="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0 scrollbar-none" id="categoryContainer">
-                    <button onclick="selectCategory('all')" class="category-btn active px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap transition-all duration-150 bg-neutral-900 text-white" data-category="all">Todos</button>
-                    <button onclick="selectCategory('Cozinha')" class="category-btn px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap transition-all duration-150 bg-neutral-50 text-neutral-600 hover:bg-neutral-100" data-category="Cozinha">Cozinha ★</button>
-                    <button onclick="selectCategory('Utensílios')" class="category-btn px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap transition-all duration-150 bg-neutral-50 text-neutral-600 hover:bg-neutral-100" data-category="Utensílios">Utensílios</button>
-                    <button onclick="selectCategory('Eletros')" class="category-btn px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap transition-all duration-150 bg-neutral-50 text-neutral-600 hover:bg-neutral-100" data-category="Eletros">Eletros</button>
-                    <button onclick="selectCategory('Promoções')" class="category-btn px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap transition-all duration-150 bg-neutral-50 text-neutral-600 hover:bg-neutral-100" data-category="Promoções">Promoções</button>
+                <div class="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0" id="categoryContainer">
+                    <button onclick="selectCategory('all')" class="category-btn active px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap bg-neutral-900 text-white" data-category="all">Todos</button>
+                    <button onclick="selectCategory('Cozinha')" class="category-btn px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap bg-neutral-50 text-neutral-600" data-category="Cozinha">Cozinha ★</button>
+                    <button onclick="selectCategory('Utensílios')" class="category-btn px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap bg-neutral-50 text-neutral-600" data-category="Utensílios">Utensílios</button>
+                    <button onclick="selectCategory('Eletros')" class="category-btn px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap bg-neutral-50 text-neutral-600" data-category="Eletros">Eletros</button>
                 </div>
-
-
-                <!-- Seletor de Ordenação por Preço -->
                 <div class="flex items-center gap-2 self-end md:self-auto">
-                    <label for="sortSelect" class="text-xs text-neutral-500 font-medium whitespace-nowrap flex items-center gap-1">
-                        <i class="fa-solid fa-arrow-down-wide-short text-neutral-400"></i> Ordenar por:
-                    </label>
-                    <select id="sortSelect" onchange="filterProducts()" class="text-xs font-semibold bg-neutral-50 hover:bg-neutral-100 border border-neutral-200 rounded-lg px-2.5 py-1.5 text-neutral-800 outline-none cursor-pointer focus:border-neutral-900 transition-all">
+                    <label for="sortSelect" class="text-xs text-neutral-500 font-medium whitespace-nowrap"><i class="fa-solid fa-arrow-down-wide-short text-neutral-400"></i> Ordenar:</label>
+                    <select id="sortSelect" onchange="filterProducts()" class="text-xs font-semibold bg-neutral-50 border border-neutral-200 rounded-lg px-2.5 py-1.5 outline-none cursor-pointer">
                         <option value="featured">Destaques</option>
                         <option value="price-asc">Menor Preço</option>
                         <option value="price-desc">Maior Preço</option>
@@ -103,249 +74,169 @@
                     </select>
                 </div>
             </div>
-            
             <div id="resultsCount" class="text-xs text-neutral-400 font-medium">Exibindo 1 produto</div>
         </div>
     </section>
 
-
-    <!-- Vitrine de Produtos -->
     <main class="max-w-5xl mx-auto px-4 pb-16 w-full flex-grow">
-        <div id="productsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <!-- Os cards de produtos serão renderizados via JavaScript -->
-        </div>
-        
-        <!-- Estado Vazio (Nenhum produto encontrado) -->
+        <div id="productsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
         <div id="emptyState" class="hidden text-center py-16 px-4 bg-white rounded-2xl border border-neutral-100 shadow-sm max-w-md mx-auto mt-6">
             <i class="fa-solid fa-basket-shopping text-neutral-300 text-5xl mb-4"></i>
             <h3 class="serif-font text-lg font-bold text-neutral-800">Nenhum produto encontrado</h3>
-            <p class="text-sm text-neutral-500 mt-1">Experimente mudar o termo de busca ou selecionar outra categoria.</p>
         </div>
     </main>
 
-
-    <!-- Rodapé -->
-    <footer class="bg-neutral-900 text-neutral-400 py-10 border-t border-neutral-800 mt-auto">
-        <div class="max-w-5xl mx-auto px-4 flex flex-col items-center text-center gap-4">
-            <img src="asset_file_22a7c8_v3.jpg" alt="Logo do Chefe" class="w-14 h-14 rounded-full object-cover border-2 border-[#D4AF37]">
-            <div>
-                <h3 class="serif-font text-white text-lg font-bold">Vitrine do Chefe</h3>
-                <p class="text-xs mt-1 max-w-md mx-auto text-neutral-400">Recomendações de utensílios e equipamentos gastronômicos com links afiliados e seguros do Mercado Livre.</p>
-            </div>
-            <div class="flex items-center gap-3 text-xs mt-2 text-neutral-500">
-                <span>© 2026 Vitrine do Chefe</span>
-                <span>•</span>
-                <span class="flex items-center gap-1 text-amber-500/80"><i class="fa-solid fa-shield-halved"></i> Compra segura Mercado Livre</span>
-            </div>
+    <footer class="bg-neutral-900 text-neutral-400 py-8 border-t border-neutral-800 mt-auto">
+        <div class="max-w-5xl mx-auto px-4 flex flex-col items-center text-center gap-3">
+            <img src="asset_file_22a7c8_v3.jpg" alt="Logo do Chefe" class="w-12 h-12 rounded-full object-cover border-2 border-[#D4AF37]">
+            <h3 class="serif-font text-white text-base font-bold">Vitrine do Chefe</h3>
+            <p class="text-xs max-w-md mx-auto text-neutral-500">Links de afiliado seguros do Mercado Livre.</p>
         </div>
     </footer>
 
-
-    <!-- PAINEL GERENCIADOR (Modal de Administração) -->
+    <!-- MODAL DE ADMINISTRAÇÃO -->
     <div id="adminModal" class="fixed inset-0 bg-neutral-900/60 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
         <div class="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl flex flex-col">
-            <div class="p-5 border-b border-neutral-100 flex items-center justify-between">
+            <div class="p-4 border-b border-neutral-100 flex items-center justify-between">
                 <div>
-                    <h3 class="font-bold text-lg text-neutral-900 flex items-center gap-2">
+                    <h3 class="font-bold text-base text-neutral-900 flex items-center gap-2">
                         <i class="fa-solid fa-sliders text-amber-600"></i> Painel da Vitrine
                     </h3>
-                    <p class="text-xs text-neutral-500 mt-0.5">Adicione ou remova seus produtos de afiliado</p>
                 </div>
-                <button onclick="toggleAdminModal()" class="text-neutral-400 hover:text-neutral-600 w-8 h-8 rounded-full hover:bg-neutral-100 flex items-center justify-center transition-all">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
+                <button onclick="toggleAdminModal()" class="text-neutral-400 w-8 h-8 rounded-full hover:bg-neutral-100 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
             </div>
 
-
-            <!-- Formulário para Novo Produto -->
-            <form id="productForm" onsubmit="saveProduct(event)" class="p-5 space-y-4 border-b border-neutral-100">
-                <h4 class="text-xs font-bold uppercase tracking-wider text-neutral-400">Cadastrar Novo Produto</h4>
-                
+            <form id="productForm" onsubmit="saveProduct(event)" class="p-4 space-y-3.5 border-b border-neutral-100">
+                <h4 id="formTitle" class="text-xs font-bold uppercase tracking-wider text-neutral-400">Cadastrar Novo Produto</h4>
+                <input type="hidden" id="pId">
                 <div>
                     <label class="block text-xs font-semibold text-neutral-700 mb-1">Título do Produto *</label>
-                    <input type="text" id="pTitle" required placeholder="Ex: Jogo De Panelas Antiaderente Cerâmica..." class="w-full text-sm border border-neutral-200 rounded-lg p-2 focus:ring-1 focus:ring-neutral-900 focus:border-neutral-900 outline-none">
+                    <input type="text" id="pTitle" required class="w-full text-sm border border-neutral-200 rounded-lg p-2 outline-none">
                 </div>
-
-
                 <div class="grid grid-cols-2 gap-3">
                     <div>
                         <label class="block text-xs font-semibold text-neutral-700 mb-1">Preço Atual (R$) *</label>
-                        <input type="text" id="pPrice" required placeholder="299,90" class="w-full text-sm border border-neutral-200 rounded-lg p-2 focus:ring-1 focus:ring-neutral-900 focus:border-neutral-900 outline-none">
+                        <input type="text" id="pPrice" required class="w-full text-sm border border-neutral-200 rounded-lg p-2 outline-none">
                     </div>
                     <div>
-                        <label class="block text-xs font-semibold text-neutral-700 mb-1">Preço Antigo / Riscado (R$)</label>
-                        <input type="text" id="pOldPrice" placeholder="596,60" class="w-full text-sm border border-neutral-200 rounded-lg p-2 focus:ring-1 focus:ring-neutral-900 focus:border-neutral-900 outline-none">
+                        <label class="block text-xs font-semibold text-neutral-700 mb-1">Preço Antigo (R$)</label>
+                        <input type="text" id="pOldPrice" class="w-full text-sm border border-neutral-200 rounded-lg p-2 outline-none">
                     </div>
                 </div>
-
-
                 <div class="grid grid-cols-2 gap-3">
                     <div>
                         <label class="block text-xs font-semibold text-neutral-700 mb-1">Categoria *</label>
-                        <select id="pCategory" required class="w-full text-sm border border-neutral-200 rounded-lg p-2 focus:ring-1 focus:ring-neutral-900 focus:border-neutral-900 outline-none bg-white">
+                        <select id="pCategory" required class="w-full text-sm border border-neutral-200 rounded-lg p-2 outline-none bg-white">
                             <option value="Cozinha">Cozinha</option>
                             <option value="Utensílios">Utensílios</option>
                             <option value="Eletros">Eletros</option>
-                            <option value="Promoções">Promoções</option>
                         </select>
                     </div>
                     <div>
                         <label class="block text-xs font-semibold text-neutral-700 mb-1">Parcelamento / Tag</label>
-                        <input type="text" id="pInstallments" placeholder="18x R$ 20,05 ou Frete Grátis" class="w-full text-sm border border-neutral-200 rounded-lg p-2 focus:ring-1 focus:ring-neutral-900 focus:border-neutral-900 outline-none">
+                        <input type="text" id="pInstallments" class="w-full text-sm border border-neutral-200 rounded-lg p-2 outline-none">
                     </div>
                 </div>
-
-
                 <div>
                     <label class="block text-xs font-semibold text-neutral-700 mb-1">Link de Afiliado Mercado Livre *</label>
-                    <input type="url" id="pLink" required placeholder="https://meli.la/..." class="w-full text-sm border border-neutral-200 rounded-lg p-2 focus:ring-1 focus:ring-neutral-900 focus:border-neutral-900 outline-none">
+                    <input type="url" id="pLink" required class="w-full text-sm border border-neutral-200 rounded-lg p-2 outline-none">
                 </div>
-
-
                 <div>
                     <label class="block text-xs font-semibold text-neutral-700 mb-1">URL da Imagem do Produto *</label>
-                    <input type="text" id="pImg" required placeholder="https://... ou imagem local" class="w-full text-sm border border-neutral-200 rounded-lg p-2 focus:ring-1 focus:ring-neutral-900 focus:border-neutral-900 outline-none">
+                    <input type="text" id="pImg" required class="w-full text-sm border border-neutral-200 rounded-lg p-2 outline-none">
                 </div>
-
-
-                <button type="submit" class="w-full bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-bold py-2.5 rounded-lg transition-all duration-150">
-                    <i class="fa-solid fa-plus mr-1"></i> Adicionar à Vitrine
-                </button>
+                <div class="flex gap-2">
+                    <button type="submit" id="submitBtn" class="flex-grow bg-neutral-900 text-white text-xs font-bold py-2.5 rounded-lg">Adicionar Produto</button>
+                    <button type="button" id="cancelEditBtn" onclick="cancelEdit()" class="hidden bg-neutral-200 text-neutral-700 text-xs font-bold px-4 py-2.5 rounded-lg">Cancelar</button>
+                </div>
             </form>
 
-
-            <!-- Lista de Produtos Cadastrados -->
-            <div class="p-5 flex-grow">
-                <h4 class="text-xs font-bold uppercase tracking-wider text-neutral-400 mb-3">Produtos na Vitrine</h4>
-                <div id="adminProductsList" class="space-y-2">
-                    <!-- Gerado dinamicamente -->
-                </div>
+            <div class="p-4 flex-grow">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-neutral-400 mb-2">Produtos Atuais</h4>
+                <div id="adminProductsList" class="space-y-2 max-h-48 overflow-y-auto"></div>
             </div>
 
-
-            <!-- Rodapé do Modal -->
             <div class="p-4 bg-neutral-50 border-t border-neutral-100 flex items-center justify-between">
-                <button onclick="resetToDefault()" class="text-xs text-red-600 hover:text-red-800 font-semibold flex items-center gap-1">
-                    <i class="fa-solid fa-rotate-left"></i> Restaurar Padrão
-                </button>
-                <button onclick="downloadHTML()" class="bg-amber-500 hover:bg-amber-600 text-neutral-950 text-xs font-bold px-4 py-2 rounded-lg flex items-center gap-1.5 transition-all shadow-sm">
-                    <i class="fa-solid fa-download"></i> Baixar HTML Pronto
-                </button>
+                <button onclick="resetToDefault()" class="text-xs text-red-600 font-semibold"><i class="fa-solid fa-rotate-left"></i> Restaurar Padrão</button>
+                <button onclick="downloadHTML()" class="bg-amber-500 text-neutral-950 text-xs font-bold px-4 py-2 rounded-lg"><i class="fa-solid fa-download"></i> Baixar HTML</button>
             </div>
         </div>
     </div>
 
-
-    <!-- Script de Funcionamento -->
     <script>
-        // Produto inicial (Jogo de Panelas Colinox Zenith 5 Peças da foto)
-        const defaultProducts = [
-            {
-                id: 1,
-                title: "Jogo De Panelas Antiaderente Cerâmica Para Indução Zenith 5 Peças Cinza - Colinox",
-                category: "Cozinha",
-                price: 299.90,
-                oldPrice: 596.60,
-                installments: "18x R$ 20,05 • Frete Grátis",
-                link: "https://meli.la/1Mq6qXN",
-                img: "my_file_375a92_2.jpg",
-                rating: 4.8,
-                sold: "1.000+",
-                isFeatured: true
-            }
-        ];
-
+        const defaultProducts = [{
+            id: 1,
+            title: "Jogo De Panelas Antiaderente Cerâmica Para Indução Zenith 5 Peças Cinza - Colinox",
+            category: "Cozinha",
+            price: 299.90,
+            oldPrice: 596.60,
+            installments: "18x R$ 20,05 • Frete Grátis",
+            link: "https://meli.la/1Mq6qXN",
+            img: "my_file_375a92_2.jpg",
+            rating: 4.8,
+            sold: "1.000+",
+            isFeatured: true
+        }];
 
         let products = JSON.parse(localStorage.getItem('vitrine_products')) || defaultProducts;
         let activeCategory = 'all';
 
-
-        // Converte strings ou números para float no formato BRL
         function parsePrice(val) {
             if (typeof val === 'number') return val;
             let clean = val.replace(/[R$\s]/g, '').replace(/\./g, '').replace(',', '.');
             return parseFloat(clean) || 0;
         }
 
-
-        // Formata valor em BRL
         function formatBRL(val) {
             return new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(val);
         }
 
-
-        // Calcula o percentual de desconto
         function calculateDiscount(current, old) {
             if (!old || old <= current) return 0;
             return Math.round(((old - current) / old) * 100);
         }
 
-
-        // Renderiza a vitrine de produtos
         function renderProducts(itemsToRender) {
             const grid = document.getElementById('productsGrid');
             const emptyState = document.getElementById('emptyState');
             const countEl = document.getElementById('resultsCount');
-
-
             grid.innerHTML = '';
-            
             if (itemsToRender.length === 0) {
                 grid.classList.add('hidden');
                 emptyState.classList.remove('hidden');
                 countEl.textContent = 'Nenhum produto exibido';
                 return;
             }
-
-
             grid.classList.remove('hidden');
             emptyState.classList.add('hidden');
             countEl.textContent = `Exibindo ${itemsToRender.length} ${itemsToRender.length === 1 ? 'produto' : 'produtos'}`;
 
-
             itemsToRender.forEach(p => {
                 const discount = calculateDiscount(p.price, p.oldPrice);
-                const discountBadge = discount > 0 
-                    ? `<span class="absolute top-3 left-3 bg-emerald-500 text-white text-[10px] font-extrabold px-2 py-1 rounded-md shadow-sm z-10 flex items-center gap-0.5"><i class="fa-solid fa-tag"></i> ${discount}% OFF</span>`
-                    : '';
-
-
-                const oldPriceHTML = p.oldPrice && p.oldPrice > p.price
-                    ? `<span class="text-xs text-neutral-400 line-through">${formatBRL(p.oldPrice)}</span>`
-                    : '';
-
-
-                const ratingHTML = p.rating 
-                    ? `<div class="flex items-center gap-1.5 text-amber-500 text-xs font-semibold mb-1">
-                        <i class="fa-solid fa-star"></i> <span>${p.rating}</span>
-                        <span class="text-neutral-400 font-normal">(${p.sold || '+1000'} vendidos)</span>
-                       </div>`
-                    : '';
-
-
+                const discountBadge = discount > 0 ? `<span class="absolute top-3 left-3 bg-emerald-500 text-white text-[10px] font-extrabold px-2 py-1 rounded-md shadow-sm z-10"><i class="fa-solid fa-tag"></i> ${discount}% OFF</span>` : '';
+                const oldPriceHTML = p.oldPrice && p.oldPrice > p.price ? `<span class="text-xs text-neutral-400 line-through">${formatBRL(p.oldPrice)}</span>` : '';
                 const card = document.createElement('div');
-                card.className = "bg-white border border-neutral-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col group relative";
+                card.className = "bg-white border border-neutral-100 rounded-2xl overflow-hidden shadow-sm flex flex-col group relative";
                 card.innerHTML = `
                     <div class="relative aspect-[4/3] overflow-hidden bg-neutral-50">
                         ${discountBadge}
-                        <img src="${p.img}" alt="${p.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <span class="absolute top-3 right-3 bg-neutral-900/80 backdrop-blur-sm text-white text-[10px] font-semibold px-2 py-1 rounded-md z-10">${p.category}</span>
+                        <img src="${p.img}" class="w-full h-full object-cover">
+                        <span class="absolute top-3 right-3 bg-neutral-900/80 text-white text-[10px] font-semibold px-2 py-1 rounded-md z-10">${p.category}</span>
                     </div>
                     <div class="p-4 flex flex-col flex-grow">
-                        ${ratingHTML}
-                        <h3 class="font-bold text-sm text-neutral-800 line-clamp-2 leading-snug group-hover:text-neutral-950 transition-colors">${p.title}</h3>
-                        
+                        <div class="flex items-center gap-1.5 text-amber-500 text-xs font-semibold mb-1">
+                            <i class="fa-solid fa-star"></i> <span>${p.rating || '4.8'}</span>
+                            <span class="text-neutral-400 font-normal">(${p.sold || '1.000+'} vendidos)</span>
+                        </div>
+                        <h3 class="font-bold text-sm text-neutral-800 line-clamp-2 leading-snug">${p.title}</h3>
                         <div class="mt-auto pt-3">
                             <div class="flex items-baseline gap-1.5 flex-wrap">
                                 ${oldPriceHTML}
                                 <span class="text-xl font-extrabold text-neutral-900">${formatBRL(p.price)}</span>
                             </div>
-                            <p class="text-[11px] text-emerald-600 font-semibold mt-0.5 flex items-center gap-1">
-                                <i class="fa-solid fa-truck-fast"></i> ${p.installments || 'Frete Grátis'}
-                            </p>
-                            
-                            <a href="${p.link}" target="_blank" rel="noopener noreferrer" class="mt-3.5 w-full bg-[#FFE600] hover:bg-[#F2D900] text-neutral-900 text-xs font-bold py-2.5 px-4 rounded-xl flex items-center justify-center gap-2 transition-all duration-150 shadow-sm border border-[#E6CE00]">
-                                <img src="https://http2.mlstatic.com/frontend-assets/ui-navigation/5.18.9/mercadolivre/favicon.svg" alt="ML" class="w-4 h-4">
+                            <p class="text-[11px] text-emerald-600 font-semibold mt-0.5"><i class="fa-solid fa-truck-fast"></i> ${p.installments || 'Frete Grátis'}</p>
+                            <a href="${p.link}" target="_blank" class="mt-3 w-full bg-[#FFE600] text-neutral-900 text-xs font-bold py-2.5 px-4 rounded-xl flex items-center justify-center gap-2 border border-[#E6CE00]">
+                                <img src="https://http2.mlstatic.com/frontend-assets/ui-navigation/5.18.9/mercadolivre/favicon.svg" class="w-4 h-4">
                                 Ver no Mercado Livre <i class="fa-solid fa-arrow-right text-[10px]"></i>
                             </a>
                         </div>
@@ -355,69 +246,39 @@
             });
         }
 
-
-        // Filtra e ordena produtos
         function filterProducts() {
             const search = document.getElementById('searchInput').value.toLowerCase().trim();
             const sortBy = document.getElementById('sortSelect').value;
-
-
             let filtered = products.filter(p => {
                 const matchSearch = p.title.toLowerCase().includes(search) || p.category.toLowerCase().includes(search);
                 const matchCategory = activeCategory === 'all' || p.category === activeCategory;
                 return matchSearch && matchCategory;
             });
-
-
-            // Ordenação
-            if (sortBy === 'price-asc') {
-                filtered.sort((a, b) => a.price - b.price);
-            } else if (sortBy === 'price-desc') {
-                filtered.sort((a, b) => b.price - a.price);
-            } else if (sortBy === 'discount-desc') {
-                filtered.sort((a, b) => {
-                    const discA = calculateDiscount(a.price, a.oldPrice);
-                    const discB = calculateDiscount(b.price, b.oldPrice);
-                    return discB - discA;
-                });
-            } else {
-                // Destaques / Ordem natural
-                filtered.sort((a, b) => (b.isFeatured ? 1 : 0) - (a.isFeatured ? 1 : 0));
-            }
-
-
+            if (sortBy === 'price-asc') filtered.sort((a, b) => a.price - b.price);
+            else if (sortBy === 'price-desc') filtered.sort((a, b) => b.price - a.price);
+            else if (sortBy === 'discount-desc') filtered.sort((a, b) => calculateDiscount(b.price, b.oldPrice) - calculateDiscount(a.price, a.oldPrice));
+            else filtered.sort((a, b) => (b.isFeatured ? 1 : 0) - (a.isFeatured ? 1 : 0));
             renderProducts(filtered);
         }
 
-
-        // Altera categoria selecionada
         function selectCategory(cat) {
             activeCategory = cat;
             document.querySelectorAll('.category-btn').forEach(btn => {
-                if (btn.getAttribute('data-category') === cat) {
-                    btn.className = "category-btn active px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap transition-all duration-150 bg-neutral-900 text-white";
-                } else {
-                    btn.className = "category-btn px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap transition-all duration-150 bg-neutral-50 text-neutral-600 hover:bg-neutral-100";
-                }
+                btn.className = btn.getAttribute('data-category') === cat ? "category-btn active px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap bg-neutral-900 text-white" : "category-btn px-3.5 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap bg-neutral-50 text-neutral-600";
             });
             filterProducts();
         }
 
-
-        // Alternar modal do admin
         function toggleAdminModal() {
             const modal = document.getElementById('adminModal');
             modal.classList.toggle('hidden');
             modal.classList.toggle('flex');
-            if (!modal.classList.contains('hidden')) {
-                renderAdminProducts();
-            }
+            if (!modal.classList.contains('hidden')) renderAdminProducts();
         }
 
-
-        // Salvar novo produto
         function saveProduct(e) {
             e.preventDefault();
+            const id = document.getElementById('pId').value;
             const title = document.getElementById('pTitle').value;
             const price = parsePrice(document.getElementById('pPrice').value);
             const oldPrice = parsePrice(document.getElementById('pOldPrice').value) || null;
@@ -426,69 +287,76 @@
             const link = document.getElementById('pLink').value;
             const img = document.getElementById('pImg').value;
 
+            if (id) {
+                const idx = products.findIndex(p => p.id == id);
+                if (idx !== -1) {
+                    products[idx] = { ...products[idx], title, price, oldPrice, category, installments, link, img };
+                }
+            } else {
+                products.push({ id: Date.now(), title, category, price, oldPrice, installments, link, img, rating: 4.8, sold: "1.000+", isFeatured: false });
+            }
 
-            const newProduct = {
-                id: Date.now(),
-                title,
-                category,
-                price,
-                oldPrice,
-                installments,
-                link,
-                img,
-                rating: 4.8,
-                sold: "1.000+",
-                isFeatured: false
-            };
-
-
-            products.push(newProduct);
             localStorage.setItem('vitrine_products', JSON.stringify(products));
-            
+            cancelEdit();
+            filterProducts();
+            renderAdminProducts();
+        }
+
+        function editProduct(id) {
+            const p = products.find(prod => prod.id == id);
+            if (!p) return;
+            document.getElementById('pId').value = p.id;
+            document.getElementById('pTitle').value = p.title;
+            document.getElementById('pPrice').value = p.price;
+            document.getElementById('pOldPrice').value = p.oldPrice || '';
+            document.getElementById('pCategory').value = p.category;
+            document.getElementById('pInstallments').value = p.installments || '';
+            document.getElementById('pLink').value = p.link;
+            document.getElementById('pImg').value = p.img;
+            document.getElementById('formTitle').innerText = "Editar Produto";
+            document.getElementById('submitBtn').innerText = "Salvar Alterações";
+            document.getElementById('cancelEditBtn').classList.remove('hidden');
+        }
+
+        function cancelEdit() {
             document.getElementById('productForm').reset();
-            filterProducts();
-            renderAdminProducts();
+            document.getElementById('pId').value = '';
+            document.getElementById('formTitle').innerText = "Cadastrar Novo Produto";
+            document.getElementById('submitBtn').innerText = "Adicionar Produto";
+            document.getElementById('cancelEditBtn').classList.add('hidden');
         }
 
-
-        // Excluir produto
         function deleteProduct(id) {
-            products = products.filter(p => p.id !== id);
-            localStorage.setItem('vitrine_products', JSON.stringify(products));
-            filterProducts();
-            renderAdminProducts();
+            if (confirm('Excluir este produto?')) {
+                products = products.filter(p => p.id != id);
+                localStorage.setItem('vitrine_products', JSON.stringify(products));
+                filterProducts();
+                renderAdminProducts();
+            }
         }
 
-
-        // Renderizar lista no admin
         function renderAdminProducts() {
             const list = document.getElementById('adminProductsList');
             list.innerHTML = '';
-
-
             products.forEach(p => {
                 const item = document.createElement('div');
-                item.className = "flex items-center justify-between gap-3 p-2 bg-neutral-50 rounded-lg border border-neutral-100 text-xs";
+                item.className = "flex items-center justify-between gap-3 p-2 bg-neutral-50 rounded-lg border text-xs";
                 item.innerHTML = `
                     <div class="flex items-center gap-2 overflow-hidden">
-                        <img src="${p.img}" class="w-9 h-9 rounded object-cover flex-shrink-0 border">
-                        <div class="overflow-hidden">
-                            <p class="font-semibold text-neutral-800 truncate">${p.title}</p>
-                            <p class="text-neutral-500">${formatBRL(p.price)} • ${p.category}</p>
-                        </div>
+                        <img src="${p.img}" class="w-8 h-8 rounded object-cover">
+                        <div class="truncate"><p class="font-semibold truncate">${p.title}</p><p class="text-neutral-500">${formatBRL(p.price)}</p></div>
                     </div>
-                    <button onclick="deleteProduct(${p.id})" class="text-red-500 hover:text-red-700 p-1">
-                        <i class="fa-solid fa-trash-can"></i>
-                    </button>
+                    <div class="flex gap-2">
+                        <button onclick="editProduct(${p.id})" class="text-blue-500 p-1"><i class="fa-solid fa-pen"></i></button>
+                        <button onclick="deleteProduct(${p.id})" class="text-red-500 p-1"><i class="fa-solid fa-trash"></i></button>
+                    </div>
                 `;
                 list.appendChild(item);
             });
         }
 
-
-        // Restaurar padrão
         function resetToDefault() {
-            if (confirm('Deseja realmente restaurar os dados originais da vitrine?')) {
+            if (confirm('Restaurar dados originais?')) {
                 products = [...defaultProducts];
                 localStorage.setItem('vitrine_products', JSON.stringify(products));
                 filterProducts();
@@ -496,19 +364,8 @@
             }
         }
 
-
-        // Baixar arquivo HTML pronto com todos os dados embutidos
         function downloadHTML() {
-            // Clona o código atual, injetando os produtos no script
             let currentHTML = document.documentElement.outerHTML;
-            
-            // Substitui a variável products estaticamente no código para que já venha salva
-            const productsJSON = JSON.stringify(products, null, 4);
-            const scriptInjected = `let products = ${productsJSON};`;
-            
-            currentHTML = currentHTML.replace(/let products = JSON\.parse\(localStorage\.getItem\('vitrine_products'\)\) \|\| defaultProducts;/, scriptInjected);
-
-
             const blob = new Blob([currentHTML], { type: 'text/html' });
             const url = URL.createObjectURL(blob);
             const a = document.createElement('a');
@@ -517,14 +374,9 @@
             document.body.appendChild(a);
             a.click();
             document.body.removeChild(a);
-            URL.revokeObjectURL(url);
         }
 
-
-        // Inicialização
-        window.onload = () => {
-            filterProducts();
-        };
+        window.onload = () => filterProducts();
     </script>
 </body>
 </html>
