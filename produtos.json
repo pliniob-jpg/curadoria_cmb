@@ -24,5 +24,44 @@
     "rating": 4.8,
     "sold": "1.000+",
     "isFeatured": false
+  },
+  {
+    "id": 1797058305269,
+    "title": "Faca Churrasco Do Chef Aço Inox Cabo Madeira Profissional 9",
+    "category": "Utensílios",
+    "price": 59.79,
+    "oldPrice": 78.9,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/1hiRdJz",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Screenshot_20261211_183915_Mercado Libre.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
+  },
+  {
+    "id": 1797084617815,
+    "title": "Fritadeira Air Fryer Forno Oven Digital 25l Mondial ",
+    "category": "Eletros",
+    "price": 869,
+    "oldPrice": null,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/15yRJ1H",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Fritadeira_Mondial 25L_Mercado Libre.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
+  },
+  {
+    "id": 1797084942027,
+    "title": "Jogo de assadeiras em alumínio com revestimento antiaderente Starflon  Tramontina",
+    "category": "Cozinha",
+    "price": 156.29,
+    "oldPrice": 183.79,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/2rQXT9Z",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Formas_Tramontina_Mercado Libre.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
   }
 ]
