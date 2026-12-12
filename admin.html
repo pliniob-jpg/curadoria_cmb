@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Controle - Vitrine do Chefe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #F3F4F6; }
+    </style>
+</head>
+<body class="text-neutral-800 min-h-screen flex flex-col antialiased">
+
+    <!-- TELA DE BLOQUEIO POR SENHA -->
+    <div id="loginScreen" class="fixed inset-0 bg-neutral-900 z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl text-center">
+            <div class="w-14 h-14 bg-amber-100 text-amber-700 rounded-full flex items-center justify-center mx-auto mb-4 text-xl">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+            <h2 class="text-lg font-bold text-neutral-900">Acesso Restrito</h2>
+            <p class="text-xs text-neutral-500 mt-1 mb-5">Digite a senha de administrador para gerenciar os produtos da vitrine.</p>
+            <form onsubmit="checkPassword(event)" class="space-y-3">
+                <input type="password" id="passInput" placeholder="Senha de acesso" required class="w-full text-sm border border-neutral-300 rounded-xl p-3 outline-none focus:border-neutral-900 text-center">
+                <p id="passError" class="text-xs text-red-600 hidden font-semibold">Senha incorreta. Tente novamente.</p>
+                <button type="submit" class="w-full bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-bold py-3 rounded-xl transition-all">
+                    Entrar no Painel
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- CABEÇALHO DO PAINEL -->
+    <header class="bg-neutral-900 text-white sticky top-0 z-40 shadow-md">
+        <div class="max-w-3xl mx-auto px-4 py-3.5 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-sliders text-amber-400"></i>
+                <div>
+                    <h1 class="text-sm md:text-base font-bold">Gerenciador da Vitrine</h1>
+                    <p class="text-[11px] text-neutral-400">Edite seus produtos e baixe o arquivo atualizado</p>
+                </div>
+            </div>
+            <a href="index.html" target="_blank" class="text-xs bg-neutral-800 hover:bg-neutral-700 text-neutral-200 px-3 py-1.5 rounded-lg font-medium flex items-center gap-1.5 border border-neutral-700">
+                Ver Vitrine <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="max-w-3xl mx-auto px-4 py-6 w-full space-y-6 flex-grow">
+
+        <!-- Aviso de Fluxo -->
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs text-amber-900 flex items-start gap-3">
+            <i class="fa-solid fa-circle-info text-amber-600 text-base mt-0.5"></i>
+            <div>
+                <p class="font-bold">Como publicar as alterações para os seguidores:</p>
+                <p class="mt-1 text-amber-800 leading-relaxed">Após adicionar ou editar seus produtos abaixo, toque no botão verde <strong>"Baixar produtos.json"</strong> no final da tela e envie esse arquivo para o seu repositório no GitHub (substituindo o antigo).</p>
+            </div>
+        </div>
+
+        <!-- Formulário de Cadastro / Edição -->
+        <div class="bg-white rounded-2xl shadow-sm border border-neutral-200 p-5">
+            <h2 id="formTitle" class="text-xs font-bold uppercase tracking-wider text-neutral-400 mb-4">Cadastrar Novo Produto</h2>
+            <form id="productForm" onsubmit="saveProduct(event)" class="space-y-4">
+                <input type="hidden" id="pId">
+                
+                <div>
+                    <label class="block text-xs font-semibold text-neutral-700 mb-1">Título do Produto *</label>
+                    <input type="text" id="pTitle" required placeholder="Ex: Jogo De Panelas Antiaderente..." class="w-full text-sm border border-neutral-200 rounded-xl p-2.5 outline-none focus:border-neutral-900">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-neutral-700 mb-1">Preço Atual (R$) *</label>
+                        <input type="text" id="pPrice" required placeholder="299,90" class="w-full text-sm border border-neutral-200 rounded-xl p-2.5 outline-none focus:border-neutral-900">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-neutral-700 mb-1">Preço Antigo (R$)</label>
+                        <input type="text" id="pOldPrice" placeholder="596,60" class="w-full text-sm border border-neutral-200 rounded-xl p-2.5 outline-none focus:border-neutral-900">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-neutral-700 mb-1">Categoria *</label>
+                        <select id="pCategory" required class="w-full text-sm border border-neutral-200 rounded-xl p-2.5 outline-none bg-white focus:border-neutral-900">
+                            <option value="Cozinha">Cozinha</option>
+                            <option value="Utensílios">Utensílios</option>
+                            <option value="Eletros">Eletros</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-neutral-700 mb-1">Parcelamento / Frete</label>
+                        <input type="text" id="pInstallments" placeholder="18x R$ 20,05 • Frete Grátis" class="w-full text-sm border border-neutral-200 rounded-xl p-2.5 outline-none focus:border-neutral-900">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-neutral-700 mb-1">Link de Afiliado Mercado Livre *</label>
+                    <input type="url" id="pLink" required placeholder="https://meli.la/..." class="w-full text-sm border border-neutral-200 rounded-xl p-2.5 outline-none focus:border-neutral-900">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-neutral-700 mb-1">URL da Imagem do Produto *</label>
+                    <input type="text" id="pImg" required placeholder="https://... ou nome-do-arquivo.jpg" class="w-full text-sm border border-neutral-200 rounded-xl p-2.5 outline-none focus:border-neutral-900">
+                </div>
+
+                <div class="flex items-center gap-2 pt-1">
+                    <input type="checkbox" id="pFeatured" class="w-4 h-4 rounded text-neutral-900">
+                    <label for="pFeatured" class="text-xs font-semibold text-neutral-700">Marcar como Destaque (aparece primeiro)</label>
+                </div>
+
+                <div class="flex gap-2 pt-2">
+                    <button type="submit" id="submitBtn" class="flex-grow bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-bold py-3 rounded-xl transition-all">
+                        <i class="fa-solid fa-plus mr-1"></i> Adicionar Produto
+                    </button>
+                    <button type="button" id="cancelEditBtn" onclick="cancelEdit()" class="hidden bg-neutral-200 hover:bg-neutral-300 text-neutral-700 text-xs font-bold px-4 py-3 rounded-xl transition-all">
+                        Cancelar
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Lista de Produtos Cadastrados -->
+        <div class="bg-white rounded-2xl shadow-sm border border-neutral-200 p-5">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="text-xs font-bold uppercase tracking-wider text-neutral-400">Produtos Cadastrados (<span id="totalCount">0</span>)</h2>
+                <button onclick="reloadFromGitHub()" class="text-xs text-blue-600 hover:underline font-semibold">
+                    <i class="fa-solid fa-rotate mr-1"></i> Sincronizar com GitHub
+                </button>
+            </div>
+            
+            <div id="adminProductsList" class="space-y-3">
+                <!-- Lista renderizada via JS -->
+            </div>
+        </div>
+
+    </main>
+
+    <!-- BARRA FIXA INFERIOR PARA EXPORTAÇÃO -->
+    <div class="bg-white border-t border-neutral-200 p-4 sticky bottom-0 z-40 shadow-lg">
+        <div class="max-w-3xl mx-auto flex items-center justify-between gap-3">
+            <button onclick="copyJSON()" class="text-xs bg-neutral-100 hover:bg-neutral-200 text-neutral-800 font-bold px-4 py-3 rounded-xl flex items-center gap-2 transition-all">
+                <i class="fa-regular fa-copy"></i> Copiar JSON
+            </button>
+            <button onclick="downloadJSON()" class="flex-grow sm:flex-grow-0 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-6 py-3 rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all">
+                <i class="fa-solid fa-download"></i> Baixar produtos.json
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // ALTERE SUA SENHA AQUI:
+        const ADMIN_PASS = "chefe2026";
+        
+        let products = [];
+
+        function checkPassword(e) {
+            e.preventDefault();
+            const val = document.getElementById('passInput').value;
+            if (val === ADMIN_PASS) {
+                sessionStorage.setItem('vitrine_auth', 'true');
+                document.getElementById('loginScreen').classList.add('hidden');
+                initAdmin();
+            } else {
+                document.getElementById('passError').classList.remove('hidden');
+            }
+        }
+
+        function parsePrice(val) {
+            if (typeof val === 'number') return val;
+            let clean = String(val).replace(/[R$\s]/g, '').replace(/\./g, '').replace(',', '.');
+            return parseFloat(clean) || 0;
+        }
+
+        function formatBRL(val) {
+            return new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(val);
+        }
+
+        async function initAdmin() {
+            const savedLocal = localStorage.getItem('vitrine_admin_draft');
+            if (savedLocal) {
+                products = JSON.parse(savedLocal);
+                renderAdminProducts();
+            } else {
+                await reloadFromGitHub();
+            }
+        }
+
+        async function reloadFromGitHub() {
+            try {
+                const response = await fetch('produtos.json?v=' + Date.now());
+                if (response.ok) {
+                    products = await response.json();
+                    localStorage.setItem('vitrine_admin_draft', JSON.stringify(products));
+                    renderAdminProducts();
+                }
+            } catch (err) {
+                console.error("Erro ao carregar produtos.json:", err);
+            }
+        }
+
+        function saveProduct(e) {
+            e.preventDefault();
+            const id = document.getElementById('pId').value;
+            const title = document.getElementById('pTitle').value;
+            const price = parsePrice(document.getElementById('pPrice').value);
+            const oldPrice = parsePrice(document.getElementById('pOldPrice').value) || null;
+            const category = document.getElementById('pCategory').value;
+            const installments = document.getElementById('pInstallments').value || 'Frete Grátis';
+            const link = document.getElementById('pLink').value;
+            const img = document.getElementById('pImg').value;
+            const isFeatured = document.getElementById('pFeatured').checked;
+
+            if (id) {
+                const idx = products.findIndex(p => p.id == id);
+                if (idx !== -1) {
+                    products[idx] = { ...products[idx], title, price, oldPrice, category, installments, link, img, isFeatured };
+                }
+            } else {
+                products.push({
+                    id: Date.now(),
+                    title,
+                    category,
+                    price,
+                    oldPrice,
+                    installments,
+                    link,
+                    img,
+                    rating: 4.8,
+                    sold: "1.000+",
+                    isFeatured
+                });
+            }
+
+            localStorage.setItem('vitrine_admin_draft', JSON.stringify(products));
+            cancelEdit();
+            renderAdminProducts();
+        }
+
+        function editProduct(id) {
+            const p = products.find(prod => prod.id == id);
+            if (!p) return;
+            document.getElementById('pId').value = p.id;
+            document.getElementById('pTitle').value = p.title;
+            document.getElementById('pPrice').value = String(p.price).replace('.', ',');
+            document.getElementById('pOldPrice').value = p.oldPrice ? String(p.oldPrice).replace('.', ',') : '';
+            document.getElementById('pCategory').value = p.category;
+            document.getElementById('pInstallments').value = p.installments || '';
+            document.getElementById('pLink').value = p.link;
+            document.getElementById('pImg').value = p.img;
+            document.getElementById('pFeatured').checked = !!p.isFeatured;
+
+            document.getElementById('formTitle').innerText = "Editando Produto";
+            document.getElementById('submitBtn').innerHTML = '<i class="fa-solid fa-check mr-1"></i> Salvar Alterações';
+            document.getElementById('cancelEditBtn').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function cancelEdit() {
+            document.getElementById('productForm').reset();
+            document.getElementById('pId').value = '';
+            document.getElementById('formTitle').innerText = "Cadastrar Novo Produto";
+            document.getElementById('submitBtn').innerHTML = '<i class="fa-solid fa-plus mr-1"></i> Adicionar Produto';
+            document.getElementById('cancelEditBtn').classList.add('hidden');
+        }
+
+        function deleteProduct(id) {
+            if (confirm('Deseja realmente remover este produto da lista?')) {
+                products = products.filter(p => p.id != id);
+                localStorage.setItem('vitrine_admin_draft', JSON.stringify(products));
+                renderAdminProducts();
+            }
+        }
+
+        function renderAdminProducts() {
+            const list = document.getElementById('adminProductsList');
+            document.getElementById('totalCount').textContent = products.length;
+            list.innerHTML = '';
+
+            if (products.length === 0) {
+                list.innerHTML = '<p class="text-xs text-neutral-400 text-center py-6">Nenhum produto cadastrado.</p>';
+                return;
+            }
+
+            products.forEach(p => {
+                const item = document.createElement('div');
+                item.className = "flex items-center justify-between gap-3 p-3 bg-neutral-50 rounded-xl border border-neutral-200 text-xs";
+                item.innerHTML = `
+                    <div class="flex items-center gap-3 overflow-hidden">
+                        <img src="${p.img}" class="w-12 h-12 rounded-lg object-cover flex-shrink-0 border bg-white">
+                        <div class="overflow-hidden">
+                            <p class="font-bold text-neutral-900 truncate">${p.title}</p>
+                            <p class="text-neutral-600 font-semibold mt-0.5">${formatBRL(p.price)} <span class="text-neutral-400 font-normal">• ${p.category}</span></p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-1.5 flex-shrink-0">
+                        <button onclick="editProduct(${p.id})" title="Editar" class="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 hover:bg-blue-100 flex items-center justify-center">
+                            <i class="fa-solid fa-pen"></i>
+                        </button>
+                        <button onclick="deleteProduct(${p.id})" title="Excluir" class="w-8 h-8 rounded-lg bg-red-50 text-red-600 hover:bg-red-100 flex items-center justify-center">
+                            <i class="fa-solid fa-trash"></i>
+                        </button>
+                    </div>
+                `;
+                list.appendChild(item);
+            });
+        }
+
+        function downloadJSON() {
+            const jsonStr = JSON.stringify(products, null, 2);
+            const blob = new Blob([jsonStr], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'produtos.json';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        function copyJSON() {
+            const jsonStr = JSON.stringify(products, null, 2);
+            navigator.clipboard.writeText(jsonStr).then(() => {
+                alert('Conteúdo do produtos.json copiado! Agora basta colar no arquivo produtos.json no GitHub.');
+            });
+        }
+
+        window.onload = () => {
+            if (sessionStorage.getItem('vitrine_auth') === 'true') {
+                document.getElementById('loginScreen').classList.add('hidden');
+                initAdmin();
+            }
+        };
+    </script>
+</body>
+</html>
