@@ -63,5 +63,31 @@
     "rating": 4.8,
     "sold": "1.000+",
     "isFeatured": false
+  },
+  {
+    "id": 1797089448439,
+    "title": "Kit 12 Potes Herméticos Acrílico Transparente ",
+    "category": "Utensílios",
+    "price": 96.9,
+    "oldPrice": 149.9,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/1dhSHvH",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/12_Potes_hermeticos_Mercado Libre.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
+  },
+  {
+    "id": 1797089774839,
+    "title": "Frigideira Allegra Fundo Triplo 24 Cm 2,1 L Inox Tramontina Cor Cinza",
+    "category": "Cozinha",
+    "price": 120.66,
+    "oldPrice": 155.08,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/1xNePRC",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Fritadeira_Mondial 25L_Mercado Libre.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
   }
 ]
