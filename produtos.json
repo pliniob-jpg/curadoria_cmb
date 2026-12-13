@@ -115,5 +115,18 @@
     "rating": 4.8,
     "sold": "1.000+",
     "isFeatured": true
+  },
+  {
+    "id": 1797204678827,
+    "title": "Assadeiras De Vidro Quadradas Kit Com 2 Peças",
+    "category": "Cozinha",
+    "price": 41.9,
+    "oldPrice": 78.9,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/2kkxVTb",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Kit_assadeiras_vidro.png",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
   }
 ]
