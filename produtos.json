@@ -102,5 +102,18 @@
     "rating": 4.8,
     "sold": "1.000+",
     "isFeatured": false
+  },
+  {
+    "id": 1797189266363,
+    "title": "Batedeira com pedestal KitchenAid Artisan KEA33 dried rose 60 Hz 127 V com Antiaderente e Indução Marrom",
+    "category": "Eletros",
+    "price": 4599,
+    "oldPrice": null,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/1fiYiYq",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Batedeira_kitchenaid_Mercado.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": true
   }
 ]
