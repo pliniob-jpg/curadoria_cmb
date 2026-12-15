@@ -141,5 +141,31 @@
     "rating": 4.8,
     "sold": "1.000+",
     "isFeatured": false
+  },
+  {
+    "id": 1797308798757,
+    "title": "Kit Churrasco Tramontina Dynamic 12 peças",
+    "category": "Utensílios",
+    "price": 128.25,
+    "oldPrice": 139.18,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/1Qw9dtS",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Talheres_churrasco_tramontina.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
+  },
+  {
+    "id": 1797308985537,
+    "title": "Pedra Afiar Amolador Granulação 3000/8000+400/1000",
+    "category": "Utensílios",
+    "price": 69,
+    "oldPrice": 129,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/1K88DA7",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Pedra_amolar.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
   }
 ]
