@@ -154,5 +154,31 @@
     "rating": 4.8,
     "sold": "1.000+",
     "isFeatured": false
+  },
+  {
+    "id": 1797448241424,
+    "title": "Faca Profissional de Pão em Aço Inox com Cabo de Madeira Pakka",
+    "category": "Cozinha",
+    "price": 29.9,
+    "oldPrice": null,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/1po2b6X",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Faca_pao_Mercado_Libre.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
+  },
+  {
+    "id": 1797449229034,
+    "title": "Kit 3 Tábua De Corte Carne Retangular De Madeira Com Suporte Teca Para Cozinha Legumes Frutas Verduras Queijos Frios Petiscos Com Canaleta e Suporte Organizador De Bancada Em Aço Preto Fosco ",
+    "category": "Cozinha",
+    "price": 113.9,
+    "oldPrice": 149.99,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/1p3AEb4",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Kit_tabua_MercadoLibre.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
   }
 ]
