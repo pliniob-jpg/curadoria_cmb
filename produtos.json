@@ -2,7 +2,7 @@
   {
     "id": 1,
     "title": "Jogo De Panelas Antiaderente Cerâmica Para Indução Zenith 5 Peças Cinza - Colinox",
-    "category": "Cozinha",
+    "category": "Panelas",
     "price": 299.9,
     "oldPrice": 596.6,
     "installments": "18x R$ 20,05 • Frete Grátis",
@@ -15,7 +15,7 @@
   {
     "id": 1797056293796,
     "title": "Panela Pressão Indução Antiaderente Ceramica 4,2l Vista Home Branca",
-    "category": "Cozinha",
+    "category": "Panelas",
     "price": 172.92,
     "oldPrice": 370,
     "installments": "Frete Grátis",
@@ -28,7 +28,7 @@
   {
     "id": 1797058305269,
     "title": "Faca Churrasco Do Chef Aço Inox Cabo Madeira Profissional 9",
-    "category": "Utensílios",
+    "category": "Talheres",
     "price": 59.79,
     "oldPrice": 78.9,
     "installments": "Frete Grátis",
@@ -80,7 +80,7 @@
   {
     "id": 1797089774839,
     "title": "Frigideira Allegra Fundo Triplo 24 Cm 2,1 L Inox Tramontina Cor Cinza",
-    "category": "Cozinha",
+    "category": "Panelas",
     "price": 120.66,
     "oldPrice": 155.08,
     "installments": "Frete Grátis",
@@ -132,7 +132,7 @@
   {
     "id": 1797307851900,
     "title": "Conjunto De Facas Inox Oster 6 Peças Premium + Cepo De Madeira ",
-    "category": "Utensílios",
+    "category": "Talheres",
     "price": 193.9,
     "oldPrice": 675,
     "installments": "18x  R$ 24,24  sem juros com cartão Mercado Pago",
@@ -145,7 +145,7 @@
   {
     "id": 1797308798757,
     "title": "Kit Churrasco Tramontina Dynamic 12 peças",
-    "category": "Utensílios",
+    "category": "Talheres",
     "price": 128.25,
     "oldPrice": 139.18,
     "installments": "Frete Grátis",
@@ -206,5 +206,31 @@
     "rating": 4.8,
     "sold": "1.000+",
     "isFeatured": true
+  },
+  {
+    "id": 1797563385633,
+    "title": "Liquidificador Portátil Oster Go Max sem Fio com USB e Jarra Tritan",
+    "category": "Eletros",
+    "price": 269.91,
+    "oldPrice": 299.99,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/26qMZQF",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Mixer_portatil.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
+  },
+  {
+    "id": 1797563645026,
+    "title": "Liquidificador Turbo Power Mondial 550W - L-99 FB",
+    "category": "Eletros",
+    "price": 100.74,
+    "oldPrice": 172.9,
+    "installments": "18x  R$ 6 , 79  com cartão Mercado Pago",
+    "link": "https://meli.la/1ngjpob",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Liquidificador_Mondial_550W.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
   }
 ]
