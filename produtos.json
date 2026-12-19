@@ -284,5 +284,57 @@
     "rating": 4.8,
     "sold": "1.000+",
     "isFeatured": false
+  },
+  {
+    "id": 1797646167278,
+    "title": "Faqueiro Tramontina Aço Inox 24 Peças Cabo Madeira",
+    "category": "Talheres",
+    "price": 192.47,
+    "oldPrice": null,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/2B4FX6s",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Talheres_cabo_madeira_tramontina.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
+  },
+  {
+    "id": 1797646226090,
+    "title": "Máquina De Fazer Waffle Mini Grill Panqueca Elétrica Vermelha",
+    "category": "Eletros",
+    "price": 54.9,
+    "oldPrice": 76,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/1kKtvVm",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/waffle_mini.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
+  },
+  {
+    "id": 1797646296272,
+    "title": "Processador Triturador Elétrico De Alimentos Inox 2 Litros",
+    "category": "Eletros",
+    "price": 74.9,
+    "oldPrice": 128,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/2hKANnC",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/processador_inox-2-litros.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
+  },
+  {
+    "id": 1797646371884,
+    "title": "Chaleira Elétrica 1,8l Ferve Água Rápido",
+    "category": "Eletros",
+    "price": 52.9,
+    "oldPrice": null,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/1E9zjgB",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/chaleira_eletrica.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
   }
 ]
