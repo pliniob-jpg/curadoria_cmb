@@ -271,5 +271,18 @@
     "rating": 4.8,
     "sold": "1.000+",
     "isFeatured": false
+  },
+  {
+    "id": 1798165342766,
+    "title": "Seringa Injetora De Temperos Carnes Frango Costela 3 Agulhas",
+    "category": "Utensílios",
+    "price": 34.99,
+    "oldPrice": 69.99,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/15XSLJg",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Injetor_tempero.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
   }
 ]
