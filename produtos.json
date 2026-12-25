@@ -219,5 +219,57 @@
     "rating": 4.8,
     "sold": "1.000+",
     "isFeatured": false
+  },
+  {
+    "id": 1798163491614,
+    "title": "Kit Churrasco Tramontina Dynamic 12 peças",
+    "category": "Talheres",
+    "price": 140,
+    "oldPrice": null,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/2vkvV3U",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Talheres_churrasco_tramontina.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
+  },
+  {
+    "id": 1798163632846,
+    "title": "Espátula Inox Cortador Raspador Massa Pão Bolo Confeitaria",
+    "category": "Utensílios",
+    "price": 19,
+    "oldPrice": null,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/1U8FQqB",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Espatula_inox.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
+  },
+  {
+    "id": 1798163813250,
+    "title": "Termômetro Culinário Digital Electro Tp300 Espeto Inox Branca 300°C",
+    "category": "Utensílios",
+    "price": 19,
+    "oldPrice": 39.99,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/22oN51G",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Termometro_culinario.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
+  },
+  {
+    "id": 1798164040140,
+    "title": "Cozedor de Ovos Elétrico a Vapor Portátil para 7 Ovos e Legumes com Desligamento Automático e Fácil Limpeza na Cozinha VYROX",
+    "category": "Eletros",
+    "price": 39.99,
+    "oldPrice": 66.99,
+    "installments": "Frete Grátis",
+    "link": "https://meli.la/22nQbGZ",
+    "img": "https://pliniob-jpg.github.io/curadoria_cmb/Cozedor_ovos.jpg",
+    "rating": 4.8,
+    "sold": "1.000+",
+    "isFeatured": false
   }
 ]
